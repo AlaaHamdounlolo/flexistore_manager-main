@@ -8,21 +8,18 @@ import '../auth/data/session_ffi.dart';
 import '../dashboard/screens/dashboard_screen.dart';
 import '../audit/screens/transactions_history_screen.dart';
 import '../audit/screens/inventory_history_screen.dart';
+import '../pos/screens/pos_screen.dart';
 
 // ── Placeholder widgets for modules not yet implemented ──────────────────────
-class PosScreen extends StatelessWidget {
-  const PosScreen({super.key});
-  @override
-  Widget build(BuildContext context) => const Center(
-    child: Text('POS Module', style: TextStyle(color: Colors.white, fontSize: 24)),
-  );
-}
 
 class ClientsScreen extends StatelessWidget {
   const ClientsScreen({super.key});
   @override
   Widget build(BuildContext context) => const Center(
-    child: Text('Clients Module', style: TextStyle(color: Colors.white, fontSize: 24)),
+    child: Text(
+      'Clients Module',
+      style: TextStyle(color: Colors.white, fontSize: 24),
+    ),
   );
 }
 
@@ -30,7 +27,10 @@ class InstallmentsScreen extends StatelessWidget {
   const InstallmentsScreen({super.key});
   @override
   Widget build(BuildContext context) => const Center(
-    child: Text('Installments Module', style: TextStyle(color: Colors.white, fontSize: 24)),
+    child: Text(
+      'Installments Module',
+      style: TextStyle(color: Colors.white, fontSize: 24),
+    ),
   );
 }
 
@@ -38,7 +38,10 @@ class InventoryScreen extends StatelessWidget {
   const InventoryScreen({super.key});
   @override
   Widget build(BuildContext context) => const Center(
-    child: Text('Inventory Module', style: TextStyle(color: Colors.white, fontSize: 24)),
+    child: Text(
+      'Inventory Module',
+      style: TextStyle(color: Colors.white, fontSize: 24),
+    ),
   );
 }
 
@@ -46,7 +49,10 @@ class ReturnsScreen extends StatelessWidget {
   const ReturnsScreen({super.key});
   @override
   Widget build(BuildContext context) => const Center(
-    child: Text('Returns Module', style: TextStyle(color: Colors.white, fontSize: 24)),
+    child: Text(
+      'Returns Module',
+      style: TextStyle(color: Colors.white, fontSize: 24),
+    ),
   );
 }
 
@@ -82,14 +88,23 @@ final appRouter = GoRouter(
         );
       },
       routes: [
-        GoRoute(path: '/dashboard', builder: (context, state) => const DashboardScreen()),
+        GoRoute(
+          path: '/dashboard',
+          builder: (context, state) => const DashboardScreen(),
+        ),
         GoRoute(path: '/pos', builder: (context, state) => const PosScreen()),
-        GoRoute(path: '/clients', builder: (context, state) => const ClientsScreen()),
+        GoRoute(
+          path: '/clients',
+          builder: (context, state) => const ClientsScreen(),
+        ),
         GoRoute(
           path: '/installments',
           builder: (context, state) => const InstallmentsScreen(),
         ),
-        GoRoute(path: '/inventory', builder: (context, state) => const InventoryScreen()),
+        GoRoute(
+          path: '/inventory',
+          builder: (context, state) => const InventoryScreen(),
+        ),
         GoRoute(
           path: '/transactions_history',
           builder: (context, state) => const TransactionsHistoryScreen(),
@@ -98,7 +113,10 @@ final appRouter = GoRouter(
           path: '/inventory_history',
           builder: (context, state) => const InventoryHistoryScreen(),
         ),
-        GoRoute(path: '/returns', builder: (context, state) => const ReturnsScreen()),
+        GoRoute(
+          path: '/returns',
+          builder: (context, state) => const ReturnsScreen(),
+        ),
       ],
     ),
   ],
